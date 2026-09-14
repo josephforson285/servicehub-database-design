@@ -9,7 +9,7 @@ What the data must store and answer, traced to the source requirements.
 
 **Out of scope :**  
 
-<!-- **Stretch:** status-change email and auto-escalation. -->
+**Stretch:** status-change email and auto-escalation. 
 
 ---
 
