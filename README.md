@@ -4,6 +4,12 @@
 
 **Status:** B4 Day 1 proposal, open to team review.
 
+ServiceHub is an internal service desk: staff raise IT, facilities and HR requests, which are routed to a department and tracked against response and resolution targets (SLAs). This repository holds the database design only. There is no application code or SQL to run here.
+
+![Operational database schema](img/oltp-schema.png)
+
+![Analytics star schema](img/analytics-star.png)
+
 ---
 
 ## Documentation
